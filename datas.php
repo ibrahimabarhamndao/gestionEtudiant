@@ -17,10 +17,40 @@ $etudiants = [
 ];
 
 $filieres = [
-
-
+    ["nom"=>"Génie Logiciel","code"=>"GL"],
+    ["nom"=>"Informatique et Réseaux","code"=>"IR"],
+    ["nom"=>"Intelligence Artificielle","code"=>"IA"],
 ];
+
+$niveaux = [
+    ["nom"=>"Licence 1","cycle"=>"Licence"],
+    ["nom"=>"Licence 2","cycle"=>"Licence"],
+    ["nom"=>"Licence 3","cycle"=>"Licence"],
+    ["nom"=>"Master 1","cycle"=>"Master"],
+    ["nom"=>"Master 2","cycle"=>"Master"],
+];
+
+
+
+$classes = [
+    ["nom"=>"L1 GL A","filiere"=>"Génie Logiciel","niveau"=>"Licence 1"],
+    ["nom"=>"L1 IR A","filiere"=>"Informatique et Réseaux","niveau"=>"Licence 1"],
+    ["nom"=>"L2 GL A","filiere"=>"Génie Logiciel","niveau"=>"Licence 2"],
+];
+
 
 if (!isset($_SESSION["etudiants"])) {
     $_SESSION["etudiants"]=$etudiants;
+}
+
+if (!isset($_SESSION["filieres"])) {
+    $_SESSION["filieres"]=$filieres;
+}
+
+if (!isset($_SESSION["niveaux"])) {
+    $_SESSION["niveaux"]=$niveaux;
+}
+
+if (!isset($_SESSION["classes"])) {
+    $_SESSION["classes"]=$classes;
 }

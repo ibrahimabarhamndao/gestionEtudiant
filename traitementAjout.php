@@ -1,6 +1,4 @@
 <?php
-
-
 $errors = [];
 if (isset($_POST["ajout"])) {
     if (empty(trim($_POST["prenom"]))) {

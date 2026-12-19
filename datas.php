@@ -16,6 +16,10 @@ $etudiants = [
 
 ];
 
+$filieres = [
+
+];
+
 if (!isset($_SESSION["etudiants"])) {
     $_SESSION["etudiants"]=$etudiants;
 }

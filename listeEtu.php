@@ -10,9 +10,9 @@
 
     
 </head>
-<body class="bg-gray-100 text-gray-800 min-h-screen font-sans">
+<body class="min-h-screen bg-slate-100 text-slate-800 antialiased">
 
-<?php require_once 'nav.php'; ?>
+    <?php require_once 'nav.php'; ?>
 <main class="max-w-4xl mx-auto px-4 py-8">
     <div class="flex items-center justify-between mb-6">
         <div>

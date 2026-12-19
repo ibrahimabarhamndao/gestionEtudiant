@@ -10,6 +10,8 @@ require_once 'traitementAjoutFiliere.php';
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ajouter une filière</title>
     <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+
 </head>
 
 <body class="min-h-screen bg-slate-100 text-slate-800 antialiased font-[Arial,sans-serif]">

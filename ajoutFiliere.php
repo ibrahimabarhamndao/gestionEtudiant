@@ -41,7 +41,7 @@ require_once 'traitementAjoutFiliere.php';
                         id="nom"
                         value="<?= htmlspecialchars($_POST["nom"] ?? "") ?>"
                         placeholder="Ex. Génie Logiciel"
-                        class="Noneblock mt-[5px] w-full rounded-lg border px-3.5 py-2.5 text-sm text-slate-900 placeholder-slate-400 transition focus:outline-none focus:ring-2 <?= isset($errors["nom"]) ? 'border-red-500 focus:border-red-500 focus:ring-red-200' : 'border-slate-300 focus:border-emerald-600 focus:ring-emerald-200' ?>">
+                        class="block mt-[5px] w-full rounded-lg border px-3.5 py-2.5 text-sm text-slate-900 placeholder-slate-400 transition focus:outline-none focus:ring-2 <?= isset($errors["nom"]) ? 'border-red-500 focus:border-red-500 focus:ring-red-200' : 'border-slate-300 focus:border-emerald-600 focus:ring-emerald-200' ?>">
                     <?php if (!empty($errors["nom"])): ?>
                         <p class="mt-1.5 text-xs font-medium text-red-600">
                             <?= htmlspecialchars($errors["nom"]) ?>
@@ -60,7 +60,7 @@ require_once 'traitementAjoutFiliere.php';
                         id="code"
                         value="<?= htmlspecialchars($_POST["code"] ?? "") ?>"
                         placeholder="Ex. GL"
-                        class="Noneblock mt-[5px] w-full rounded-lg border px-3.5 py-2.5 text-sm text-slate-900 placeholder-slate-400 transition focus:outline-none focus:ring-2 <?= isset($errors["code"]) ? 'border-red-500 focus:border-red-500 focus:ring-red-200' : 'border-slate-300 focus:border-emerald-600 focus:ring-emerald-200' ?>">
+                        class="block mt-[5px] w-full rounded-lg border px-3.5 py-2.5 text-sm text-slate-900 placeholder-slate-400 transition focus:outline-none focus:ring-2 <?= isset($errors["code"]) ? 'border-red-500 focus:border-red-500 focus:ring-red-200' : 'border-slate-300 focus:border-emerald-600 focus:ring-emerald-200' ?>">
                     <?php if (!empty($errors["code"])): ?>
                         <p class="mt-1.5 text-xs font-medium text-red-600">
                             <?= htmlspecialchars($errors["code"]) ?>

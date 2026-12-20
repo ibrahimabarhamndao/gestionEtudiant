@@ -3,12 +3,15 @@ require_once 'datas.php';
 
 $errors = [];
 if (isset($_POST["ajout"])) {
+
     if (empty(trim($_POST["prenom"]))) {
         $errors["prenom"] = "Le prénom est obligatoire.";
     }
+
     if (empty(trim($_POST["nom"]))) {
         $errors["nom"] = "Le nom est obligatoire.";
     }
+    
     if (empty(trim($_POST["email"]))) {
         $errors["email"] = "L'email est obligatoire.";
     } elseif (!filter_var(trim($_POST["email"]), FILTER_VALIDATE_EMAIL)) {

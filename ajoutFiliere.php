@@ -35,12 +35,7 @@ require_once 'traitementAjoutFiliere.php';
                     <label for="nom" class="mb-1.5 block text-sm font-medium text-slate-700">
                         Nom de la filière
                     </label>
-                    <input
-                        type="text"
-                        name="nom"
-                        id="nom"
-                        value="<?= htmlspecialchars($_POST["nom"] ?? "") ?>"
-                        placeholder="Ex. Génie Logiciel"
+                    <input type="text" name="nom" id="nom" value="<?= htmlspecialchars($_POST["nom"] ?? "") ?>" placeholder="Ex. Génie Logiciel"
                         class="block mt-[5px] w-full rounded-lg border px-3.5 py-2.5 text-sm text-slate-900 placeholder-slate-400 transition focus:outline-none focus:ring-2 <?= isset($errors["nom"]) ? 'border-red-500 focus:border-red-500 focus:ring-red-200' : 'border-slate-300 focus:border-emerald-600 focus:ring-emerald-200' ?>">
                     <?php if (!empty($errors["nom"])): ?>
                         <p class="mt-1.5 text-xs font-medium text-red-600">
@@ -54,12 +49,7 @@ require_once 'traitementAjoutFiliere.php';
                     <label for="code" class="mb-1.5 block text-sm font-medium text-slate-700">
                         Code
                     </label>
-                    <input
-                        type="text"
-                        name="code"
-                        id="code"
-                        value="<?= htmlspecialchars($_POST["code"] ?? "") ?>"
-                        placeholder="Ex. GL"
+                    <input type="text" name="code" id="code" value="<?= htmlspecialchars($_POST["code"] ?? "") ?>" placeholder="Ex. GL"
                         class="block mt-[5px] w-full rounded-lg border px-3.5 py-2.5 text-sm text-slate-900 placeholder-slate-400 transition focus:outline-none focus:ring-2 <?= isset($errors["code"]) ? 'border-red-500 focus:border-red-500 focus:ring-red-200' : 'border-slate-300 focus:border-emerald-600 focus:ring-emerald-200' ?>">
                     <?php if (!empty($errors["code"])): ?>
                         <p class="mt-1.5 text-xs font-medium text-red-600">

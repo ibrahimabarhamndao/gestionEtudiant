@@ -29,7 +29,7 @@ require_once 'traitementAjoutNiveau.php';
                 <thead class="bg-slate-50 border-b border-gray-200">
                     <tr>
                         <th colspan="2" class="p-4 font-normal">
-                            <form action="ajoutNiveau.php" method="post" novalidate class="flex flex-col sm:flex-row gap-3 items-stretch sm:items-center">
+                            <form action="" method="post" novalidate class="flex flex-col sm:flex-row gap-3 sm:items-start">
                                 <div class="flex-1">
                                     <input
                                         type="text"

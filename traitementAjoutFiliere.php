@@ -27,7 +27,7 @@ if (isset($_POST["ajout"])) {
             "nom" => trim($_POST["nom"]),
             "code" => trim($_POST["code"])
         ];
-        header("Location: listefiliere.php");
+        header("Location: listeFiliere.php");
         exit;
     }
 }

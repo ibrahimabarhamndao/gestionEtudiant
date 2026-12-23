@@ -47,7 +47,7 @@ if (isset($_POST["ajout"])) {
             "filiere" => trim($_POST["filiere"]),
             "niveau" => trim($_POST["niveau"])
         ];
-        header("Location: listeClasses.php");
+        header("Location: listeClasse.php");
         exit;
     }
 }
